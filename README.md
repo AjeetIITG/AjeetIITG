@@ -1,16 +1,17 @@
-## Hi there 👋
 
-<!--
-**AjeetIITG/AjeetIITG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- **Name:** Ajeet Kushwaha
+- **Education:** B.Tech (E&TC) at IET DAVV & B.Sc (Data Science) at IIT Guwahati.
+- **Goal:** Mastering C++ and moving towards Python for Open Source contributions.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- **Language:** C++, Python
+- **Tools:** VS Code, GCC Compiler, Git/GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📁 Repository Structure
+The codes are organized by topics:
+- `Arrays/` - Sorting, Searching, and Basic Operations.
+- `Linked-Lists/` - Singly, Doubly, and Circular.
+- `Stacks-Queues/` - Implementation and Applications.
+- `Trees/` - Binary Trees and BST.
+- `Recursion/` - Classic recursion problems.
+
